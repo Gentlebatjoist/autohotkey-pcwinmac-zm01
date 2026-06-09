@@ -1,4 +1,4 @@
-# 
+# Premium AutoHotkey plugins for Mac OS | Automatic AutoHotkey plugins for PC Windows. Featuring data visualization and real-time monitoring — optimized for maximum performance on every platform.
 
 
 
